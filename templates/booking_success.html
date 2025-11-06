@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h4 class="mb-0">Booking Confirmed!</h4>
+            </div>
+            <div class="card-body text-center">
+                <div class="mb-4">
+                    <i class="fas fa-check-circle text-success" style="font-size: 3rem;"></i>
+                </div>
+                <h5>Your booking has been confirmed</h5>
+                <p class="mb-3">Booking ID: #{{ booking.id }}</p>
+                <div class="booking-details text-start">
+                    <p><strong>Hostel:</strong> {{ booking.hostel.name }}</p>
+                    <p><strong>Check-in:</strong> {{ booking.check_in_date }}</p>
+                    <p><strong>Check-out:</strong> {{ booking.check_out_date }}</p>
+                    <p><strong>Booking Date:</strong> {{ booking.booking_date.strftime('%Y-%m-%d %H:%M') }}</p>
+                </div>
+                <div class="mt-4">
+                    <a href="{{ url_for('my_bookings') }}" class="btn btn-primary">View My Bookings</a>
+                    <a href="{{ url_for('index') }}" class="btn btn-outline-primary">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

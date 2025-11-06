@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Manage Hostels</h2>
+<div class="alert alert-info">
+    <p>Hostel management page - Add, edit, or remove hostels here.</p>
+    <a href="{{ url_for('add_hostel') }}" class="btn btn-primary">Add New Hostel</a>
+</div>
+{% endblock %}
